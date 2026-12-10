@@ -12,11 +12,7 @@ This course is developed with the help of AI by a person who is also on their vi
 
 ## Start here
 
-- [The 10-week course](docs/curriculum.md)
-- [Using AI tools safely and effectively](docs/using-ai-tools.md)
-- [Reusable prompts to personalise your learning](docs/prompts.md)
-- [Courses, tools and learning resources](docs/resources.md)
-- [How to contribute](CONTRIBUTING.md)
+The content here is just a skeleton for a course that you can use to create a learning plan that is suited to exactly your needs. Use the [course personalisation prompt](prompts.md#1-personalise-the-learning-path) to turn this into an individual plan.
 
 ## Who this course is for
 
@@ -47,19 +43,6 @@ You can follow the course with a web app, mobile app, desktop application, websi
 | 8 | Application security | A prioritised security review and access-control map |
 | 9 | Privacy, legal context and operations | A data inventory, retention plan and operational runbook |
 | 10 | Technical oversight and capstone | A repeatable AI review process and a technical handbook for your project |
-
-## How to personalise the course
-
-Start with the [personalisation prompts](docs/prompts.md). You can ask an AI assistant to adapt the course to your:
-
-- country, region, language and applicable laws;
-- available time and learning budget;
-- current experience and preferred learning style;
-- project type, technical stack and stage of development;
-- AI tools, subscriptions, hardware and online services;
-- privacy, security and risk requirements.
-
-The course is intentionally vendor-neutral. Examples mention popular products to make the concepts concrete, but product features, prices and plan limits change. Always check the provider's current documentation and settings.
 
 ## What you should be able to do afterwards
 
@@ -100,6 +83,18 @@ This is intended to be a living community course. Contributions are welcome, inc
 - vetted courses, books and free learning materials;
 - corrections when links, features, prices or standards change;
 - translations and accessibility improvements.
+
+### The content of this course structure:
+- [The 10-week course](docs/curriculum.md)
+- [Using AI tools safely and effectively](docs/using-ai-tools.md)
+- [Reusable prompts to personalise your learning](docs/prompts.md)
+- [Courses, tools and learning resources](docs/resources.md)
+- [How to contribute](CONTRIBUTING.md)
+
+### What lives here, what doesn't
+Given that I myself am learning about this right now, most of the actual learning material lives elsewhere. This is my way of figuring out what topics are important for vibe coders to learn about, and then refer them to the right (ideally free) resources. 
+
+As such, the main focus of the content here is to provide a structure and descriptions. This may change, but this is the approach for now. Exceptions include course content where it isn't available elsewhere, or where a free resource can be created, especially where the content is not available at an affordable price.
 
 Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request. Keep recommendations vendor-neutral where possible, distinguish facts from opinion, and include a date and source when adding information that can change.
 
