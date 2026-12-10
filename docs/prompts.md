@@ -31,7 +31,7 @@ PERSONAL CONTEXT
 - Accessibility or learning preferences: [DETAILS]
 - Existing programming knowledge: [NONE / A LITTLE / SOME / OTHER]
 
-PROJECT CONTEXT
+PROJECT CONTEXT [IF YOU'RE ALREADY WORKING ON SOMETHING, DELETE IF NOT APPLICABLE TO YOU]
 - What I am building: [WEB APP / MOBILE APP / WEBSITE / AUTOMATION / OTHER]
 - Purpose and users: [DESCRIPTION]
 - Current stage: [IDEA / PROTOTYPE / BETA / PRODUCTION]
@@ -41,9 +41,9 @@ PROJECT CONTEXT
 - Types of data handled: [CATEGORIES ONLY; DO NOT INCLUDE REAL RECORDS]
 - Countries where the business, users or data processing are located: [JURISDICTIONS]
 
-Create a realistic learning plan based on the 10-week course "Vibe Coding for People Who Don't Know How to Code".
+Create a realistic learning plan based on the 10-week course "Vibe Coding for People Who Don't Know How to Code" – https://github.com/MikeZimonyi/vibecoding-for-n00bs.
 
-Tailor the content to my experience and project. Explain which modules are essential, which can be shortened, and which optional topics I should add. Do not assume I can write code. Explain technical terms in plain language.
+Tailor the content to my context I outlined above. Explain which modules are essential, which can be shortened, and which optional topics I should add. Do not assume I can write code. Explain technical terms in plain language.
 
 For courses and resources, research current options available in my country and preferred language. Prioritise official providers, universities, public education bodies and respected technical organisations. Show current prices in my currency, tax treatment where known, prerequisites, availability, delivery format and date checked. Link to official sources. Do not invent prices or availability; flag anything that needs confirmation.
 
