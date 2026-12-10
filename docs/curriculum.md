@@ -1,8 +1,3 @@
----
-layout: default
-title: The 10-week course
----
-
 # The 10-week course
 
 **Default pace:** 4–6 hours per week for ten weeks. Adjust the pace to your experience, project and available time.
