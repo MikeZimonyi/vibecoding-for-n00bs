@@ -1,12 +1,14 @@
 # Vibe Coding for People Who Don't Know How to Code
 
-**A practical, community-maintained course on using AI to build software—and understanding what you are shipping.**
+**A practical course on using AI to build software—and understanding what you are shipping. Community input welcome!**
 
 You do not need to become a professional programmer to build useful software with AI. But you do need enough understanding to direct AI tools, protect your information, control what those tools can access, recognise risky decisions, test what has been built and know when to involve an experienced professional.
 
 This course is for people who are learning to build websites, mobile apps, internal tools, automations and other software with AI assistants or coding agents. It covers both sides of the work: **how to use AI effectively and safely, and how to understand the software AI helps create.**
 
 > The goal is not to write every line of code yourself. It is to become an informed, capable builder who can direct AI, understand the system, verify the work and take responsibility for the result.
+
+This course is maintained by a person who is also on their vibe coding journey. I want to share what I've learned along the way, and also learn from others who know more about this field than me, as well as from others who are also on the same journey. 
 
 ## Start here
 
@@ -28,11 +30,11 @@ This course is designed for people who:
 - need to understand permissions, privacy, costs and the risks of connecting AI to their code, computer and online accounts;
 - want to make informed technical decisions without becoming full-time software developers.
 
-You can follow the course with a web app, mobile app, desktop application, website, internal tool, automation or no-code/low-code project. Not every topic will apply equally to every project; the prompts help you tailor the course.
+You can follow the course with a web app, mobile app, desktop application, website, internal tool, automation or no-code/low-code project. Not every topic will apply equally to every person and project; the prompts help you tailor the course.
 
 ## Course at a glance
 
-**Default pace:** 10 weeks, around 4–6 hours per week. Go at your own pace; the weeks are learning modules, not deadlines.
+**Default pace:** ~10 weeks, around 4–6 hours per week. Go at your own pace; the weeks are learning modules, not deadlines.
 
 | Week | Focus | Practical outcome |
 |---|---|---|
@@ -92,7 +94,7 @@ By the end, you should be better able to:
 This is intended to be a living community course. Contributions are welcome, including:
 
 - clearer explanations and beginner-friendly examples;
-- new exercises and reusable prompts;
+- new topics, exercises and reusable prompts;
 - learning paths for different countries, languages and legal jurisdictions;
 - tool comparisons and permission walkthroughs;
 - hardware guidance and local-AI experiments;
