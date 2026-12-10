@@ -8,7 +8,7 @@ This course is for people who are learning to build websites, mobile apps, inter
 
 > The goal is not to write every line of code yourself. It is to become an informed, capable builder who can direct AI, understand the system, verify the work and take responsibility for the result.
 
-This course is maintained by a person who is also on their vibe coding journey. I want to share what I've learned along the way, and also learn from others who know more about this field than me, as well as from others who are also on the same journey. 
+This course is developed with the help of AI by a person who is also on their vibe coding journey. I want to share what I've learned along the way, and also learn from others who know more about this field than me, as well as from others who are also on the same journey. 
 
 ## Start here
 
