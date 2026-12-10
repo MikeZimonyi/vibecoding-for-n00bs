@@ -1,11 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ page.title }} | {{ site.title }}</title>
-    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-  </head>
+  <header>
+  <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+  <p>{{ site.description }}</p>
+
+  <nav>
+    <a href="{{ '/' | relative_url }}">Home</a>
+    <a href="{{ '/curriculum' | relative_url }}">10-week course</a>
+    <a href="{{ '/using-ai-tools' | relative_url }}">Using AI tools</a>
+    <a href="{{ '/prompts' | relative_url }}">Prompts</a>
+    <a href="{{ '/resources' | relative_url }}">Resources</a>
+  </nav>
+</header>
   <body>
     <header>
       <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
