@@ -1,8 +1,3 @@
----
-layout: default
-title: Courses, tools and learning resources
----
-
 # Courses, tools and learning resources
 
 This is a curated starting list, not an endorsement or a complete catalogue. Prefer official documentation and primary sources for product capabilities, technical and legal topics. Course quality, availability, fees, languages, hardware requirements and product features can change.
