@@ -1,8 +1,3 @@
----
-layout: default
-title: Using AI tools safely and effectively
----
-
 # Using AI tools safely and effectively
 
 This guide supports Weeks 1–3 of the course. It explains the AI side of AI-assisted development: what the models do, how the different interfaces work, what they may be able to access, how to control usage and when local models may make sense.
