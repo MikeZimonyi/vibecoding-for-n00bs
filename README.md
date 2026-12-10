@@ -14,6 +14,13 @@ This course is developed with the help of AI by a person who is also on their vi
 
 The content here is just a skeleton for a course that you can use to create a learning plan that is suited to exactly your needs. Use the [course personalisation prompt](prompts.md#1-personalise-the-learning-path) to turn this into an individual plan.
 
+### Core content
+- [The 10-week course](docs/curriculum.md)
+- [Using AI tools safely and effectively](docs/using-ai-tools.md)
+- [Reusable prompts to personalise your learning](docs/prompts.md)
+- [Courses, tools and learning resources](docs/resources.md)
+- [How to contribute](CONTRIBUTING.md)
+
 ## Who this course is for
 
 This course is designed for people who:
@@ -83,13 +90,6 @@ This is intended to be a living community course. Contributions are welcome, inc
 - vetted courses, books and free learning materials;
 - corrections when links, features, prices or standards change;
 - translations and accessibility improvements.
-
-### The content of this course structure:
-- [The 10-week course](docs/curriculum.md)
-- [Using AI tools safely and effectively](docs/using-ai-tools.md)
-- [Reusable prompts to personalise your learning](docs/prompts.md)
-- [Courses, tools and learning resources](docs/resources.md)
-- [How to contribute](CONTRIBUTING.md)
 
 ### What lives here, what doesn't
 Given that I myself am learning about this right now, most of the actual learning material lives elsewhere. This is my way of figuring out what topics are important for vibe coders to learn about, and then refer them to the right (ideally free) resources. 
