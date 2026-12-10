@@ -1,8 +1,3 @@
----
-layout: default
-title: Reusable AI prompts
----
-
 # Reusable AI prompts
 
 These prompts are starting points. Replace the bracketed fields with your own details. They are designed to work with general-purpose AI assistants and AI coding tools; adapt the wording to the capabilities and privacy settings of the tool you use.
