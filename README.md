@@ -17,7 +17,6 @@ This course is developed with the help of AI by a person who is also on their vi
 - [Reusable prompts to personalise your learning](docs/prompts.md)
 - [Courses, tools and learning resources](docs/resources.md)
 - [How to contribute](CONTRIBUTING.md)
-- [How to publish this course](PUBLISHING.md)
 
 ## Who this course is for
 
